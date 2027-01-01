@@ -1839,10 +1839,10 @@ onetime@^7.0.0:
   dependencies:
     mimic-function "^5.0.0"
 
-openapi-types@8.0.0:
-  version "8.0.0"
-  resolved "https://registry.npmjs.org/openapi-types/-/openapi-types-8.0.0.tgz#7e1979538798d31a3c3bfed667e5e9295402f9bc"
-  integrity sha512-dcHYyCDOAy4QQTrur5Sn1L3lPVspB7rd04Rw/Q7AsMvfV797IiWgmKziFCbq8VhnBoREU/SPPSBDxtK9Biwa1g==
+openapi-types@13.1.1:
+  version "13.1.1"
+  resolved "https://registry.npmjs.org/openapi-types/-/openapi-types-13.1.1.tgz#c6f2955e023e37093713591e155f182e0bf26c4c"
+  integrity sha512-t5nEPDFpCBY0Sz0MwZ+D8W0u/cOuYJ/xuN9RnUv76yFyKHE3b+dA//UMqJcc2wy4g+AEwcTOpdke5CLs20GddA==
 
 opencollective-postinstall@^2.0.2:
   version "2.0.3"
